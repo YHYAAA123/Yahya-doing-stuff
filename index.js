@@ -1,1 +1,1 @@
-document.getElementById("message").textContent = "Hello from index.js!";
+document.getElementById("message").textContent = 5
